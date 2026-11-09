@@ -5,10 +5,11 @@ target/
 # IDE
 .idea/
 *.iml
-.vscode/
 .settings/
 .project
 .classpath
 
 # OS
 .DS_Store
+config.bat
+node_modules
